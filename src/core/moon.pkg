@@ -1,0 +1,19 @@
+options(
+  link: {
+    "js": {
+      "format": "esm",
+      "exports": [
+        "resolve_route",
+        "init_pool",
+        "reset_pool",
+        "max_attempts_for",
+        "max_upstream_error_attempts",
+        "pick_key",
+        "on_upstream_response",
+        "on_network_error",
+        "next_available_in_ms",
+        "get_pool_status_json",
+      ],
+    },
+  },
+)

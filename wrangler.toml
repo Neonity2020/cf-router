@@ -1,0 +1,11 @@
+name = "openrouter-gateway"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+[build]
+command = "moon build --target js --release"
+
+[vars]
+MAX_RETRY_ATTEMPTS = "5"
+OPENROUTER_REFERER = "https://openrouter-gateway.local"
+OPENROUTER_TITLE = "OpenRouter Multi-Key Gateway"

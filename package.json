@@ -1,0 +1,17 @@
+{
+  "name": "openrouter-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:mbt": "moon build --target js --release",
+    "test:mbt": "moon test --target js",
+    "test:worker": "node --test test/worker.test.mjs",
+    "test": "pnpm run test:mbt && pnpm run build:mbt && pnpm run test:worker",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.172.1"
+  }
+}

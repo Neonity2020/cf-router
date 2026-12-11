@@ -1,0 +1,37 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "zion/cf-router/core"
+
+// Values
+pub let action_pass_through : Int32
+
+pub let action_retry_key_error : Int32
+
+pub let action_retry_upstream_error : Int32
+
+pub fn get_pool_status_json(Double) -> String
+
+pub fn init_pool(Int32) -> Unit
+
+pub fn max_attempts_for(Int32) -> Int32
+
+pub fn max_upstream_error_attempts() -> Int32
+
+pub fn next_available_in_ms(Double) -> Double
+
+pub fn on_network_error(Int32, Double) -> Int32
+
+pub fn on_upstream_response(Int32, Int32, Double, Double) -> Int32
+
+pub fn pick_key(Double) -> Int32
+
+pub fn reset_pool() -> Unit
+
+pub fn resolve_route(String, String, String, String, String) -> String
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits
